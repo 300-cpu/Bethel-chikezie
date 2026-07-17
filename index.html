@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+              <title>Bethel Chikezie Onwukwe • Cybersecurity Student</title>
+ 
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:wght@700;900&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+ 
+  <style>
+    body {
+      font-family: "Century Gothic", "Apple Gothic", "DM Sans", system_ui, sans-serif;
+      background: #ffffff;
+      color: #1a1a1a;
+    }
+   
+    .heading-font {
+      font-family: 'Fraunces', Georgia, serif;
+    }
+    .nav-link:hover { color: #e8a838 !important; }
+    .portfolio-card, .blog-card {
+      transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+                  box-shadow 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      background: white;
+      border: 1px solid #e5e7eb;
+    }
+   
+    .portfolio-card:hover, .blog-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    }
+    .section-title {
+      color: #1a1a1a;
+    }
+    .text-muted {
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body class="w-full min-h-screen">
+  <!-- NAV -->
+  <header class="w-full border-b border-gray-200 sticky top-0 z-50 bg-white/95 backdrop-blur-md">
+    <nav class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl flex items-center justify-center" style="background: #e8a838;">
+          <span class="text-white font-bold text-2xl leading-none mt-0.5">BC</span>
+        </div>
+        <span class="heading-font text-2xl font-bold tracking-tight">Bethel Chikezie</span>
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="#about" class="nav-link text-gray-600 hover:text-[#e8a838]">About</a>
+        <a href="#academics" class="nav-link text-gray-600 hover:text-[#e8a838]">Academics</a>
+        <a href="#projects" class="nav-link text-gray-600 hover:text-[#e8a838]">Projects</a>
+        <a href="#blog" class="nav-link text-gray-600 hover:text-[#e8a838]">Blog</a>
+        <a href="#contact" class="nav-link text-gray-600 hover:text-[#e8a838]">Contact</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden w-10 h-10 flex items-center justify-center text-gray-600">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </nav>
+  </header>
+  <main>
+    <!-- HERO -->
+    <section id="about" class="max-w-6xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+      <div class="max-w-lg">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full mb-6 bg-[#e8a838]/10">
+          <div class="w-2 h-2 rounded-full animate-pulse" style="background: #e8a838;"></div>
+          <span class="text-sm font-medium tracking-wider" style="color: #e8a838;">CYBERSECURITY • MIVA OPEN UNIVERSITY • LAGOS</span>
+        </div>
+       
+        <h1 class="heading-font text-5xl md:text-[56px] leading-[1.05] tracking-tighter font-dark-blue">
+          Hello, I'm   <span></span><span style="color: #9b7d08;">Bethel Chikezie Onwukwe</span>
+        </h1>
+       
+        <p class="mt-6 text-xl leading-relaxed text-gray-600">
+          A passionate Cybersecurity student at MIVA Open University, dedicated to developing strong technical skills in network security, ethical hacking, and digital protection.
+        </p>
+       
+        <div class="flex flex-wrap gap-4 mt-8">
+          <a href="#blog" class="inline-flex items-center justify-center px-8 py-3.5 rounded-2xl font-semibold text-base transition-all active:scale-[0.985]"
+             style="background: #e8a838; color: white;">
+            Read My Blog
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center px-8 py-3.5 rounded-2xl font-semibold text-base border border-gray-300 hover:bg-gray-50 transition-all">
+            Get in Touch
+          </a>
+        </div>
+      </div>
+
+      <div class="relative flex justify-center md:justify-end">
+ <div class="max-w-3xl mx-auto p-6">
+  <img 
+    src="eco.jpg.png" 
+    class="w-full rounded-3xl shadow-2xl" 
+    alt="Eco Image">
+</div>
+</div>
+    </section>
+
+    <!-- VIDEO PLAYER -->
+    <section class="max-w-5xl mx-auto px-6 py-16">
+      <div class="text-center mb-10">
+        <h2 class="heading-font text-4xl font-bold tracking-tighter">MIVA AI Hackathon 2026</h2>
+        <p class="mt-2 text-gray-600">Watch the official promo video</p>
+      </div>
+      <div id="video-wrapper" class="mx-auto transition-all duration-500 rounded-3xl overflow-hidden border border-gray-200 bg-white shadow-sm">
+       <div class="w-full max-w-3xl mx-auto">
+  <div class="aspect-video bg-black rounded-xl overflow-hidden shadow-2xl">
+    <iframe 
+      class="w-full h-full" 
+      src="https://www.youtube.com/embed/rjMJ9RanVFI" 
+      title="Video Title"
+      frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>
+       
+        <div class="px-5 py-3 flex items-center justify-between border-t border-gray-100">
+          <div class="flex items-center gap-3">
+            <button onclick="toggleVideoPlayer()"
+                    class="w-9 h-9 flex items-center justify-center bg-[#e8a838] text-white rounded-full hover:bg-[#d89a2f] transition-colors">
+              <i id="video-play-icon" data-lucide="play" class="w-4 h-4 ml-0.5"></i>
+            </button>
+            
+          </div>
+          <span class="text-xs text-gray-500">50 seconds</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACADEMICS -->
+    <section id="academics" class="max-w-6xl mx-auto px-6 py-16 border-t border-gray-100">
+      <div class="text-center mb-12">
+        <h2 class="heading-font text-4xl font-bold tracking-tighter section-title">Academics</h2>
+      </div>
+     
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="portfolio-card rounded-3xl p-8">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="w-12 h-12 rounded-2xl bg-[#e8a838]/10 flex items-center justify-center">
+              <i data-lucide="graduation-cap" class="w-6 h-6 text-[#e8a838]"></i>
+            </div>
+            <div>
+              <h3 class="font-semibold text-xl">MIVA Open University</h3>
+              <p class="text-gray-600">B.Sc. Cybersecurity • 100 Level</p>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-card rounded-3xl p-8">
+          <h3 class="font-semibold text-xl mb-4">Career Goal</h3>
+          <p class="text-gray-600 leading-relaxed">
+            My goal is to become a cybersecurity professional specializing in network security, ethical hacking, and digital security.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="max-w-6xl mx-auto px-6 py-16 border-t border-gray-100">
+      <div class="text-center mb-12">
+        <h2 class="heading-font text-4xl font-bold tracking-tighter section-title">Projects</h2>
+      </div>
+     
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="portfolio-card rounded-3xl p-7">
+          <div class="w-12 h-12 rounded-2xl bg-[#e8a838]/10 flex items-center justify-center mb-6">
+            <i data-lucide="shield" class="w-6 h-6 text-[#e8a838]"></i>
+          </div>
+          <h3 class="font-semibold text-xl mb-3">Personal Portfolio Website</h3>
+          <p class="text-gray-600 text-sm">A responsive portfolio built with Tailwind CSS showcasing my cybersecurity journey.</p>
+        </div>
+        <div class="portfolio-card rounded-3xl p-7">
+          <div class="w-12 h-12 rounded-2xl bg-[#e8a838]/10 flex items-center justify-center mb-6">
+            <i data-lucide="code" class="w-6 h-6 text-[#e8a838]"></i>
+          </div>
+          <h3 class="font-semibold text-xl mb-3">Web Technologies Practice</h3>
+          <p class="text-gray-600 text-sm">Building responsive and secure web applications.</p>
+        </div>
+
+        <div class="portfolio-card rounded-3xl p-7">
+          <div class="w-12 h-12 rounded-2xl bg-[#e8a838]/10 flex items-center justify-center mb-6">
+            <i data-lucide="pen" class="w-6 h-6 text-[#e8a838]"></i>
+          </div>
+          <h3 class="font-semibold text-xl mb-3">Digital marketing </h3>
+          <p class="text-gray-600 text-sm">AI content creator , graphic design and motion design with AI</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== ACADEMIC PLANNER ==================== -->
+<section class="max-w-5xl mx-auto px-6 py-16">
+  <div class="text-center mb-10">
+    <h2 class="heading-font text-4xl font-bold tracking-tighter text-[#1a1a1a]">Academic Planner</h2>
+    <p class="mt-2 text-gray-600">100 Level • B.Sc. Cybersecurity • MIVA Open University</p>
+  </div>
+
+  <!-- Student Info Card -->
+  <div class="bg-[#03061f] border border-white/10 rounded-3xl p-6 md:p-8 mb-8 text-white">
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+      <div>
+        <p class="text-xs text-[#a8a49a] uppercase tracking-widest">Student Name</p>
+        <p class="font-semibold text-lg">Bethel Chikezie Onwukwe</p>
+      </div>
+      <div>
+        <p class="text-xs text-[#a8a49a] uppercase tracking-widest">Programme</p>
+        <p class="font-semibold">B.Sc. Cybersecurity</p>
+      </div>
+      <div>
+        <p class="text-xs text-[#a8a49a] uppercase tracking-widest">Level</p>
+        <p class="font-semibold">100 Level</p>
+      </div>
+      <div>
+        <p class="text-xs text-[#a8a49a] uppercase tracking-widest">Semester</p>
+        <input type="text" value="First Semester 2025/2026" 
+               class="bg-transparent border-b border-white/20 w-full focus:outline-none text-white text-sm">
+      </div>
+    </div>
+  </div>
+
+  <!-- Courses Table -->
+  <div class="mb-10">
+    <h3 class="font-semibold text-xl mb-4 flex items-center gap-2 text-[#1a1a1a]">
+      <i data-lucide="book-open" class="w-5 h-5 text-[#e8a838]"></i> 
+      Registered Courses
+    </h3>
+    
+    <div class="overflow-x-auto rounded-2xl border border-gray-200 bg-white">
+      <table class="w-full text-sm min-w-[700px]">
+        <thead class="bg-gray-100">
+          <tr>
+            <th class="text-left p-4 font-medium text-gray-700">Course Code</th>
+            <th class="text-left p-4 font-medium text-gray-700">Course Title</th>
+            <th class="text-center p-4 font-medium text-gray-700">Assignment</th>
+            <th class="text-center p-4 font-medium text-gray-700">Quiz/Test</th>
+            <th class="text-center p-4 font-medium text-gray-700">Exam</th>
+            <th class="text-center p-4 font-medium text-gray-700">Status</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-200 text-gray-700">
+          <tr>
+            <td class="p-4 font-mono font-medium">COS 101</td>
+            <td class="p-4">Introduction to Computing</td>
+            <td class="p-4 text-center"><input type="date" class="bg-white border border-gray-300 rounded px-2 py-1 text-sm w-full"></td>
+            <td class="p-4 text-center"><input type="date" class="bg-white border border-gray-300 rounded px-2 py-1 text-sm w-full"></td>
+            <td class="p-4 text-center"><input type="date" class="bg-white border border-gray-300 rounded px-2 py-1 text-sm w-full"></td>
+            <td class="p-4 text-center">
+              <select class="bg-white border border-gray-300 rounded px-2 py-1 text-sm w-full">
+                <option>Not Started</option>
+                <option>In Progress</option>
+                <option>Completed</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-4 font-mono font-medium">COS 102</td>
+            <td class="p-4">Problem Solving</td>
+            <td class="p-4 text-center"><input type="date" class="bg-white border border-gray-300 rounded px-2 py-1 text-sm w-full"></td>
+            <td class="p-4 text-center"><input type="date" class="bg-white border border-gray-300 rounded px-2 py-1 text-sm w-full"></td>
+            <td class="p-4 text-center"><input type="date" class="bg-white border border-gray-300 rounded px-2 py-1 text-sm w-full"></td>
+            <td class="p-4 text-center">
+              <select class="bg-white border border-gray-300 rounded px-2 py-1 text-sm w-full">
+                <option>Not Started</option>
+                <option>In Progress</option>
+                <option>Completed</option>
+              </select>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Weekly Study Schedule + Checklist -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+    
+    <!-- Weekly Schedule -->
+    <div class="bg-[#03061f] border border-white/10 rounded-3xl p-6 md:p-7 text-white">
+      <h3 class="font-semibold text-xl mb-5 flex items-center gap-2">
+        <i data-lucide="calendar" class="w-5 h-5 text-[#e8a838]"></i> 
+        Weekly Study Schedule
+      </h3>
+      <div class="space-y-4 text-sm">
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
+          <span class="font-medium">Monday</span> 
+          <input type="text" placeholder="e.g. 6:00pm - 8:00pm" class="bg-transparent border-b border-white/20 w-full sm:w-48 text-right text-white">
+        </div>
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
+          <span class="font-medium">Tuesday</span> 
+          <input type="text" placeholder="e.g. 5:00pm - 7:00pm" class="bg-transparent border-b border-white/20 w-full sm:w-48 text-right text-white">
+        </div>
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
+          <span class="font-medium">Wednesday</span> 
+          <input type="text" placeholder="e.g. 4:00pm - 6:00pm" class="bg-transparent border-b border-white/20 w-full sm:w-48 text-right text-white">
+        </div>
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
+          <span class="font-medium">Thursday</span> 
+          <input type="text" placeholder="e.g. 6:00pm - 8:00pm" class="bg-transparent border-b border-white/20 w-full sm:w-48 text-right text-white">
+        </div>
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
+          <span class="font-medium">Friday</span> 
+          <input type="text" placeholder="e.g. 3:00pm - 5:00pm" class="bg-transparent border-b border-white/20 w-full sm:w-48 text-right text-white">
+        </div>
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
+          <span class="font-medium">Saturday</span> 
+          <input type="text" placeholder="e.g. 10:00am - 12:00pm" class="bg-transparent border-b border-white/20 w-full sm:w-48 text-right text-white">
+        </div>
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
+          <span class="font-medium">Sunday</span> 
+          <input type="text" placeholder="Revision / Rest" class="bg-transparent border-b border-white/20 w-full sm:w-48 text-right text-white">
+        </div>
+      </div>
+    </div>
+
+    <!-- Assignment Checklist -->
+    <div class="bg-[#03061f] border border-white/10 rounded-3xl p-6 md:p-7 text-white">
+      <h3 class="font-semibold text-xl mb-5 flex items-center gap-2">
+        <i data-lucide="check-square" class="w-5 h-5 text-[#e8a838]"></i> 
+        Assignment Checklist
+      </h3>
+      <div class="space-y-3 text-sm">
+        <label class="flex items-center gap-3 cursor-pointer"><input type="checkbox" class="accent-[#e8a838]"> Complete weekly readings</label>
+        <label class="flex items-center gap-3 cursor-pointer"><input type="checkbox" class="accent-[#e8a838]"> Submit assignments before deadlines</label>
+        <label class="flex items-center gap-3 cursor-pointer"><input type="checkbox" class="accent-[#e8a838]"> Review lecture notes</label>
+        <label class="flex items-center gap-3 cursor-pointer"><input type="checkbox" class="accent-[#e8a838]"> Practice coding exercises</label>
+        <label class="flex items-center gap-3 cursor-pointer"><input type="checkbox" class="accent-[#e8a838]"> Prepare for quizzes</label>
+        <label class="flex items-center gap-3 cursor-pointer"><input type="checkbox" class="accent-[#e8a838]"> Revise for exams</label>
+      </div>
+    </div>
+  </div>
+
+  <!-- Semester Goals -->
+  <div class="mt-8 bg-[#03061f] border border-white/10 rounded-3xl p-6 md:p-7 text-white">
+    <h3 class="font-semibold text-xl mb-5 flex items-center gap-2">
+      <i data-lucide="target" class="w-5 h-5 text-[#e8a838]"></i> 
+      Semester Goals
+    </h3>
+    <ul class="space-y-2 text-sm">
+      <li class="flex items-start gap-3"><span class="text-[#e8a838] mt-1">→</span> Maintain a strong GPA.</li>
+      <li class="flex items-start gap-3"><span class="text-[#e8a838] mt-1">→</span> Submit assignments on time.</li>
+      <li class="flex items-start gap-3"><span class="text-[#e8a838] mt-1">→</span> Improve Python programming skills.</li>
+      <li class="flex items-start gap-3"><span class="text-[#e8a838] mt-1">→</span> Learn basic Linux commands.</li>
+      <li class="flex items-start gap-3"><span class="text-[#e8a838] mt-1">→</span> Build at least one cybersecurity project.</li>
+    </ul>
+  </div>
+</section>
+
+ 
+
+<!-- ==================== CERTIFICATIONS ==================== -->
+<section id="certifications" class="w-full py-16 border-t border-gray-200" style="background: #ffffff;">
+  <div class="max-w-6xl mx-auto px-6">
+    
+    <!-- Header -->
+    <div class="text-center mb-12">
+      <div class="uppercase tracking-[3px] text-xs font-semibold mb-3" style="color: #f8f6f4;">CREDENTIALS</div>
+      <h2 class="heading-font text-4xl md:text-5xl font-bold tracking-tighter text-[#1a1a1a]">Certifications</h2>
+      <p class="mt-3 text-gray-600 max-w-md mx-auto">
+        IBM Professional Certifications in Cloud Security, Data Platform Administration, and Attack Surface Management.
+      </p>
+    </div>
+
+    <!-- Certification Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+      
+      <!-- Card 1: Cloud Pak for Security -->
+      <div class="cert-card opacity-0 translate-y-8 transition-all duration-700 bg-[#1a1d27] rounded-3xl p-7 border border-white/10 flex flex-col">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background: #0f62fe;">
+            <span class="text-white font-bold text-xs">IBM</span>
+          </div>
+        </div>
+        <h3 class="font-bold text-xl tracking-tight text-white">Cloud Pak for Security V1.10</h3>
+        <p class="text-[#e8a838] text-sm font-medium mt-1">Administrator • IBM Professional Certified</p>
+        <p class="mt-4 text-[#b8b2a7] text-sm flex-1">
+          Expertise in administering and managing IBM Cloud Pak for Security, including deployment and security operations.
+        </p>
+      </div>
+
+      <!-- Card 2: Cloud Pak for Data -->
+      <div class="cert-card opacity-0 translate-y-8 transition-all duration-700 bg-[#1a1d27] rounded-3xl p-7 border border-white/10 flex flex-col">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background: #0f62fe;">
+            <span class="text-white font-bold text-xs">IBM</span>
+          </div>
+        </div>
+        <h3 class="font-bold text-xl tracking-tight text-white">Cloud Pak for Data V4.X</h3>
+        <p class="text-[#e8a838] text-sm font-medium mt-1">Administrator • IBM Professional Certified</p>
+        <p class="mt-4 text-[#b8b2a7] text-sm flex-1">
+          Proficiency in IBM Cloud Pak for Data administration, data governance, and platform management.
+        </p>
+      </div>
+
+      <!-- Card 3: Randori Attack Surface Management -->
+      <div class="cert-card opacity-0 translate-y-8 transition-all duration-700 bg-[#1a1d27] rounded-3xl p-7 border border-white/10 flex flex-col">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background: #a2191f;">
+            <span class="text-white font-bold text-xs">IBM</span>
+          </div>
+        </div>
+        <h3 class="font-bold text-xl tracking-tight text-white">Randori Attack Surface Management</h3>
+        <p class="text-[#e8a838] text-sm font-medium mt-1">IBM Security • Technical Sales Intermediate</p>
+        <p class="mt-4 text-[#b8b2a7] text-sm flex-1">
+          Technical knowledge in continuous attack surface discovery, risk prioritization, and external attack surface management using IBM Randori.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script>
+  // Slide-up animation for certification cards
+  function initCertAnimation() {
+    const cards = document.querySelectorAll('.cert-card');
+    
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, index) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.classList.remove('opacity-0', 'translate-y-8');
+            entry.target.classList.add('opacity-100', 'translate-y-0');
+          }, index * 150); // Staggered animation
+          
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.2
+    });
+
+    cards.forEach(card => observer.observe(card));
+  }
+
+  // Initialize when page loads
+  window.addEventListener('load', initCertAnimation);
+</script>
+
+   
+</section>
+
+<script>
+  // Slide-up animation for certification cards
+  function initCertAnimation() {
+    const cards = document.querySelectorAll('.cert-card');
+    
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, index) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.classList.remove('opacity-0', 'translate-y-8');
+            entry.target.classList.add('opacity-100', 'translate-y-0');
+          }, index * 150); // Staggered animation
+          
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.2
+    });
+
+    cards.forEach(card => observer.observe(card));
+  }
+
+  // 1. Target the image element using its unique ID
+const profileImage = document.getElementById('eco.jpg');
+
+// 2. Set the src attribute to your new image filename
+profileImage.src = 'eco.jpg';
+
+  // Initialize when page loads
+  window.addEventListener('load', initCertAnimation);
+</script>
+
+    <!-- CONTACT -->
+    <section id="contact" class="max-w-6xl mx-auto px-6 py-16 border-t border-gray-100">
+      <div class="max-w-2xl mx-auto text-center">
+        <h2 class="heading-font text-4xl font-bold tracking-tighter section-title">Let's Connect</h2>
+        <p class="mt-4 text-gray-600 text-lg">I'm always open to conversations about cybersecurity, learning, and opportunities.</p>
+       
+        <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="mailto:bethelchikezie@gmail.com"
+             class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl font-semibold text-base transition-all"
+             style="background: #e8a838; color: white;">
+            Send me an email
+          </a>
+          <a href="https://www.linkedin.com/in/bethel-chikezie-5104aa256/" target="_blank"
+             class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl font-semibold text-base border border-gray-300 hover:bg-gray-50 transition-all">
+            Connect on LinkedIn
+          </a>
+        </div>
+       
+        <p class="mt-8 text-xs text-gray-500">Lagos, Nigeria • MIVA Open University • Open to opportunities in Cybersecurity</p>
+      </div>
+    </section>
+  </main>
+  <footer class="border-t border-gray-100 py-9">
+    <div class="max-w-6xl mx-auto px-6 text-center text-sm text-gray-500">
+      © 2026 Bethel Chikezie Onwukwe . All rights reserved.
+    </div>
+
+    
+  </footer>
+
+  <script>
+    function initIcons() {
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+    }
+    function initMobileMenu() {
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      let menuOpen = false;
+      menuBtn.addEventListener('click', () => {
+        menuOpen = !menuOpen;
+        if (menuOpen) {
+          mobileMenu.classList.remove('hidden');
+          menuBtn.innerHTML = '<i data-lucide="x" class="w-6 h-6"></i>';
+        } else {
+          mobileMenu.classList.add('hidden');
+          menuBtn.innerHTML = '<i data-lucide="menu" class="w-6 h-6"></i>';
+        }
+        initIcons();
+      });
+    }
+    // Floating Video Player on Scroll
+    function initFloatingVideo() {
+      const videoWrapper = document.getElementById('video-wrapper');
+      if (!videoWrapper) return;
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) {
+          videoWrapper.style.position = 'fixed';
+          videoWrapper.style.bottom = '20px';
+          videoWrapper.style.right = '20px';
+          videoWrapper.style.width = '320px';
+          videoWrapper.style.zIndex = '999';
+          videoWrapper.style.boxShadow = '0 10px 15px -3px rgb(0 0 0 / 0.1)';
+        } else {
+          videoWrapper.style.position = 'relative';
+          videoWrapper.style.bottom = 'auto';
+          videoWrapper.style.right = 'auto';
+          videoWrapper.style.width = '100%';
+          videoWrapper.style.boxShadow = 'none';
+        }
+      });
+    }
+    function init() {
+      initIcons();
+      initMobileMenu();
+      initFloatingVideo();
+    }
+    window.onload = init;
+  </script>
+</body>
+</html>
